@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maneh Wear | Printing Baju & Jersey Sublimation Malaysia</title>
+    <meta name="description" content="Pakar printing baju Malaysia, jersey sublimation, dan custom apparel untuk pasukan sukan serta organisasi.">
+    <!-- Google Fonts: Montserrat (Bold for logo style) & Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .logo-font {
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        :root {
+            --maneh-primary: #4a0404; /* Dark Maroon */
+            --maneh-accent: #8b0000;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #2d0202 0%, #000000 100%);
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Menghilangkan background putih pada logo menggunakan blend mode */
+        .logo-blend {
+            mix-blend-mode: multiply;
+        }
+
+        /* Float animation for the hero image */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-anim {
+            animation: float 5s ease-in-out infinite;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #4a0404; border-radius: 5px; }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+
+    <!-- NAVIGATION -->
+    <header class="fixed w-full z-50 glass-nav border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <!-- LOGO FROM GOOGLE DRIVE (Direct Link Proxy) dengan logo-blend -->
+                <img src="https://lh3.googleusercontent.com/d/1KN6d80pGWprcS9vn6zpwmxlL0EJuh8t-" alt="Maneh Wear Logo" class="h-14 w-auto object-contain logo-blend">
+                <div class="flex flex-col leading-none">
+                    <span class="logo-font text-2xl font-900 tracking-tighter text-slate-900">MANEH</span>
+                    <span class="logo-font text-[10px] tracking-[0.4em] text-red-800 font-bold">WEAR</span>
+                </div>
+            </div>
+            
+            <div class="hidden lg:flex items-center gap-8">
+                <a href="#home" class="font-bold text-sm tracking-widest hover:text-red-700 transition-colors">UTAMA</a>
+                <a href="#collection" class="font-bold text-sm tracking-widest hover:text-red-700 transition-colors">KOLEKSI</a>
+                <a href="#contact" class="font-bold text-sm tracking-widest hover:text-red-700 transition-colors">HUBUNGI</a>
+                <a href="https://wa.me/601158811112?text=Hai%20Maneh%20Wear,%20saya%20ingin%20mendapatkan%20sebut%20harga%20untuk%20printing%20baju." target="_blank" class="bg-red-950 text-white px-6 py-2.5 rounded-md font-black text-xs tracking-widest hover:bg-red-800 transition-all shadow-lg">SEBUT HARGA</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="lg:hidden" onclick="toggleMenu()">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-white hidden flex-col items-center justify-center gap-8 text-2xl font-black transition-all">
+        <button class="absolute top-6 right-6" onclick="toggleMenu()">
+            <i data-lucide="x" class="w-10 h-10"></i>
+        </button>
+        <a href="#home" onclick="toggleMenu()" class="logo-font">UTAMA</a>
+        <a href="#collection" onclick="toggleMenu()" class="logo-font">KOLEKSI</a>
+        <a href="https://wa.me/601158811112?text=Hai%20Maneh%20Wear,%20saya%20ingin%20mendapatkan%20sebut%20harga%20untuk%20printing%20baju." onclick="toggleMenu()" class="text-red-800 logo-font" target="_blank">SEBUT HARGA</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 hero-gradient overflow-hidden text-white">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8 relative z-10">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-2 rounded-full text-[10px] font-black uppercase tracking-[0.3em]">
+                    <span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>
+                    Premium Sublimation Malaysia
+                </div>
+                <h1 class="logo-font text-6xl lg:text-8xl font-900 leading-[0.9]">
+                    STYLE <br><span class="text-red-600">TANPA</span> HAD
+                </h1>
+                <p class="text-lg text-white/70 max-w-lg font-light leading-relaxed">
+                    Kami tidak sekadar mencetak baju, kami membina identiti pasukan anda. Kualiti fabrik microfiber premium dengan teknologi cetakan sublimation terkini.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#collection" class="bg-white text-black px-10 py-4 rounded-lg font-black uppercase tracking-widest text-center shadow-2xl hover:bg-red-600 hover:text-white transition-all">
+                        Lihat Katalog
+                    </a>
+                    <a href="https://wa.me/601158811112?text=Hai%20Maneh%20Wear,%20saya%20ingin%20mendapatkan%20sebut%20harga%20untuk%20printing%20baju." target="_blank" class="bg-transparent border-2 border-white/20 px-10 py-4 rounded-lg font-black uppercase tracking-widest text-center hover:bg-white/10 transition-all">
+                        Sebut Harga
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative flex justify-center items-center group">
+                <!-- Large Logo in Hero Background - Menggunakan mix-blend-mode screen agar putih hilang di bg gelap -->
+                <img src="https://lh3.googleusercontent.com/d/1KN6d80pGWprcS9vn6zpwmxlL0EJuh8t-" alt="Maneh Logo Watermark" class="absolute w-full h-full object-contain opacity-10 scale-150 rotate-12 pointer-events-none" style="mix-blend-mode: screen;">
+                <div class="relative w-full max-w-md float-anim">
+                    <div class="bg-gradient-to-b from-red-900/20 to-transparent p-4 rounded-[3rem] border border-white/10">
+                        <img src="https://images.unsplash.com/photo-1571945153237-4929e783ee4a?auto=format&fit=crop&w=800&q=80" alt="Mockup Baju" class="rounded-[2.5rem] shadow-2xl w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGO BANNER (TRUST) -->
+    <div class="bg-black py-10 border-y border-white/5">
+        <div class="container mx-auto px-6 flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all">
+             <span class="logo-font text-white font-900 text-xl tracking-tighter">MANEHWEAR</span>
+             <span class="logo-font text-white font-900 text-xl tracking-tighter">SUBLIMATION</span>
+             <span class="logo-font text-white font-900 text-xl tracking-tighter">PREMIUM</span>
+             <span class="logo-font text-white font-900 text-xl tracking-tighter">MALAYSIA</span>
+        </div>
+    </div>
+
+    <!-- DESIGN COLLECTION -->
+    <section id="collection" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center mb-16">
+            <h2 class="logo-font text-4xl font-900 text-slate-900">Koleksi Terkini</h2>
+            <p class="text-slate-500 mt-2 font-medium">Design yang membuatkan anda menonjol dari yang lain.</p>
+        </div>
+
+        <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+             <!-- Card -->
+            <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-slate-100 card-hover transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-6">
+                    <h3 class="logo-font text-white text-xl font-bold mb-4">EDISI 4X4</h3>
+                    <a href="https://wa.me/601158811112" class="bg-white text-black text-[10px] font-black tracking-widest px-4 py-2 rounded uppercase">Pilih Design</a>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-slate-100 card-hover transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1511746015098-99aa997bb59a?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-6">
+                    <h3 class="logo-font text-white text-xl font-bold mb-4">ANIME SERIES</h3>
+                    <a href="https://wa.me/601158811112" class="bg-white text-black text-[10px] font-black tracking-widest px-4 py-2 rounded uppercase">Pilih Design</a>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-slate-100 card-hover transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-6">
+                    <h3 class="logo-font text-white text-xl font-bold mb-4">JERSEY BOLA</h3>
+                    <a href="https://wa.me/601158811112" class="bg-white text-black text-[10px] font-black tracking-widest px-4 py-2 rounded uppercase">Pilih Design</a>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-slate-100 card-hover transition-all duration-500">
+                <img src="https://images.unsplash.com/photo-1599058917232-d750c185967c?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-6">
+                    <h3 class="logo-font text-white text-xl font-bold mb-4">KOLEJ SERIES</h3>
+                    <a href="https://wa.me/601158811112" class="bg-white text-black text-[10px] font-black tracking-widest px-4 py-2 rounded uppercase">Pilih Design</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-black rounded-[3rem] overflow-hidden shadow-2xl flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-12 flex flex-col justify-center items-center md:items-start text-center md:text-left text-white border-b md:border-b-0 md:border-r border-white/10">
+                    <img src="https://lh3.googleusercontent.com/d/1KN6d80pGWprcS9vn6zpwmxlL0EJuh8t-" alt="Contact Logo" class="h-24 w-auto mb-8 filter brightness-200 grayscale logo-blend">
+                    <h2 class="logo-font text-4xl font-900 leading-tight mb-4 tracking-tighter">TEMPAH <br>SEKARANG</h2>
+                    <p class="text-slate-400 font-medium">Klik butang untuk sebut harga pantas melalui WhatsApp.</p>
+                </div>
+                <div class="md:w-1/2 p-12 bg-white flex flex-col justify-center items-center">
+                    <div class="w-20 h-20 bg-red-100 rounded-full flex items-center justify-center mb-8">
+                        <i data-lucide="message-circle" class="text-red-900 w-10 h-10"></i>
+                    </div>
+                    <a href="https://wa.me/601158811112?text=Hai%20Maneh%20Wear,%20saya%20ingin%20tanya%20mengenai%20sebut%20harga%20tempahan%20baju." target="_blank" class="w-full bg-red-950 text-white py-5 px-8 rounded-xl font-black text-xl tracking-widest text-center shadow-xl hover:bg-red-800 transition-all transform hover:scale-105">
+                        WHATSAPP KAMI
+                    </a>
+                    <p class="mt-6 text-xs font-bold text-slate-400 uppercase tracking-widest">Respon sepantas 10 minit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white pt-20 pb-10 border-t">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
+                <div class="flex flex-col items-center md:items-start">
+                    <img src="https://lh3.googleusercontent.com/d/1KN6d80pGWprcS9vn6zpwmxlL0EJuh8t-" alt="Footer Logo" class="h-16 w-auto mb-4 logo-blend">
+                    <p class="text-slate-500 font-medium text-center md:text-left">Pakar Printing Sublimation Premium Malaysia.</p>
+                </div>
+                
+                <div class="flex gap-12 text-center md:text-left">
+                    <div>
+                        <h5 class="logo-font font-800 text-xs tracking-widest mb-6">MENU</h5>
+                        <ul class="space-y-3 text-sm font-bold text-slate-400">
+                            <li><a href="#home" class="hover:text-red-800 transition-colors">UTAMA</a></li>
+                            <li><a href="#collection" class="hover:text-red-800 transition-colors">KOLEKSI</a></li>
+                            <li><a href="#contact" class="hover:text-red-800 transition-colors">HUBUNGI</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="logo-font font-800 text-xs tracking-widest mb-6">SOSIAL</h5>
+                        <ul class="space-y-3 text-sm font-bold text-slate-400">
+                            <li><a href="#" class="hover:text-red-800 transition-colors">TIKTOK</a></li>
+                            <li><a href="#" class="hover:text-red-800 transition-colors">INSTAGRAM</a></li>
+                            <li><a href="#" class="hover:text-red-800 transition-colors">FACEBOOK</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t pt-10 text-center">
+                <p class="text-[10px] font-black text-slate-300 tracking-[0.4em] uppercase">© 2024 MANEH WEAR MALAYSIA. SEMUA HAK TERPELIHARA.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WA -->
+    <a href="https://wa.me/601158811112" target="_blank" class="fixed bottom-6 right-6 bg-red-950 text-white p-4 rounded-xl shadow-2xl flex items-center gap-3 group z-50 hover:bg-red-800 transition-all border border-white/10">
+        <i data-lucide="whatsapp" class="w-7 h-7"></i>
+        <span class="max-w-0 group-hover:max-w-xs overflow-hidden transition-all duration-500 whitespace-nowrap font-black uppercase text-xs tracking-widest">WhatsApp Sekarang</span>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Init Icons
+        lucide.createIcons();
+
+        // Toggle Menu
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        }
+
+        // Smooth scroll for nav
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId.startsWith('#')) {
+                    e.preventDefault();
+                    document.querySelector(targetId).scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
